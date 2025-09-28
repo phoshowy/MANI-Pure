@@ -1,0 +1,19 @@
+CUDA_VISIBLE_DEVICES=0 python -u main_clip.py \
+    --num_test 512 \
+    --batch_size 64\
+    --epsilon 0.03 \
+    --alpha 0.007 \
+    --pgd_iters 10 \
+    --eot_iter 10 \
+    --attack_t 100 \
+    --reverse_t 5 \
+    --purify_t 100 \
+    --purify_reverse_t 5\
+    --data_seed 0 \
+    --noise_schedule Original \
+    --sample_schedule DDPM \
+    --Imagenet 0\
+    --phase 12\
+    --amplitude 13  \
+    --norm Linf \
+    --clip_model ViT-L/14\
